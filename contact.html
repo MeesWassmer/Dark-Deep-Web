@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Dark/Deep Web</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+    <h1>// DARK/DEEP WEB</h1>
+    <p>&gt; Alles wat je moet weten over het verborgen internet_</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="verschil.html">Deep vs Dark Web</a></li>
+        <li><a href="hoe-werkt-het.html">Hoe werkt het?</a></li>
+        <li><a href="geschiedenis.html">Geschiedenis</a></li>
+        <li><a href="gevaren.html">Gevaren &amp; Ethiek</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+<main>
+    <div class="section" data-label="[ MAKER ]">
+        <h2>Persoonlijke Informatie</h2>
+        <table>
+            <tr><th>Gegeven</th><th>Informatie</th></tr>
+            <tr><td>Naam</td><td>Mees Wassmer & Sofia Isaza</td></tr>
+            <tr><td>School</td><td>Laar & Berg</td></tr>
+            <tr><td>Klas</td><td>6 VWO</td></tr>
+            <tr><td>E-mail</td><td>533340@edu.laarenberg.nl &mdash; 527763@edu.laarenberg.nl</td></tr>
+        </table>
+    </div>
+
+    <div class="section" data-label="[ CONTACTFORMULIER ]">
+        <h2>Stuur een bericht</h2>
+        <form class="contact-form" action="contact_verwerk.php" method="POST">
+            <label for="naam">NAAM *</label>
+            <input type="text" id="naam" name="naam" placeholder="jouw naam" required />
+
+            <label for="email">E-MAILADRES *</label>
+            <input type="email" id="email" name="email" placeholder="jouw@email.nl" required />
+
+            <label for="onderwerp">ONDERWERP</label>
+            <input type="text" id="onderwerp" name="onderwerp" placeholder="waar gaat je bericht over?" />
+
+            <label for="bericht">BERICHT *</label>
+            <textarea id="bericht" name="bericht" placeholder="typ hier je bericht..." required></textarea>
+
+            <button type="submit">VERSTUUR BERICHT &gt;&gt;</button>
+        </form>
+    </div>
+</main>
+<footer>
+    <p>&copy; 2026 Dark/Deep Web &mdash; <span>Gemaakt door Mees & Sofia</span> | Alle rechten voorbehouden</p>
+</footer>
+</body>
+</html>

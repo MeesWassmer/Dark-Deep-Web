@@ -1,0 +1,57 @@
+/* style.css - Dark Web Website */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Courier New', Courier, monospace; background-color: #0a0a0a; color: #00ff41; line-height: 1.7; }
+body::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.05) 2px, rgba(0,0,0,0.05) 4px); pointer-events: none; z-index: 9999; }
+header { background-color: #000; border-bottom: 2px solid #00ff41; padding: 25px 20px; text-align: center; }
+header h1 { font-size: 38px; color: #00ff41; text-shadow: 0 0 10px #00ff41, 0 0 20px #00ff41; letter-spacing: 4px; text-transform: uppercase; }
+header h1::after { content: "_"; animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+header p { color: #007a1f; font-size: 13px; margin-top: 5px; letter-spacing: 2px; }
+nav { background-color: #000; border-bottom: 1px solid #003b0f; overflow: visible; }
+nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: nowrap; overflow-x: auto; }
+nav ul li { position: relative; }
+nav ul li a { display: block; color: #00ff41; text-decoration: none; padding: 13px 12px; font-size: 12px; letter-spacing: 0px; text-transform: uppercase; border-right: 1px solid #003b0f; transition: background 0.2s; white-space: nowrap; }
+nav ul li a:hover, nav ul li a.active { background-color: #00ff41; color: #000; }
+nav ul li .dropdown { display: none; position: absolute; top: 100%; left: 0; background-color: #000; border: 1px solid #00ff41; min-width: 200px; z-index: 999; }
+nav ul li:hover .dropdown { display: block; }
+nav ul li .dropdown li a { padding: 10px 16px; font-size: 12px; border-bottom: 1px solid #003b0f; border-right: none; }
+nav ul li .dropdown li a:hover { background-color: #00ff41; color: #000; }
+main { max-width: 960px; margin: 30px auto; padding: 0 20px; }
+.banner { background-color: #000; border: 1px solid #00ff41; box-shadow: 0 0 15px rgba(0,255,65,0.2); padding: 35px; margin-bottom: 25px; text-align: center; }
+.banner h2 { font-size: 22px; color: #00ff41; text-shadow: 0 0 8px #00ff41; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 3px; }
+.banner p { color: #aaa; font-size: 14px; }
+.section { background-color: #0d0d0d; border: 1px solid #1a4d1a; padding: 25px; margin-bottom: 22px; }
+.section h2 { color: #00ff41; text-transform: uppercase; letter-spacing: 2px; border-bottom: 1px solid #1a4d1a; padding-bottom: 10px; margin-bottom: 15px; font-size: 16px; }
+.section p { color: #b0b0b0; font-size: 14px; margin-bottom: 10px; }
+.section strong { color: #00ff41; }
+.warning { background-color: #1a0000; border: 1px solid #ff4141; color: #ff4141; padding: 12px 18px; font-size: 13px; margin-bottom: 22px; letter-spacing: 1px; }
+.cards { display: flex; gap: 15px; flex-wrap: wrap; margin: 15px 0; }
+.card { background-color: #000; border: 1px solid #00ff41; padding: 18px; flex: 1; min-width: 200px; }
+.card h3 { color: #00ff41; font-size: 14px; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px; }
+.card p { color: #999; font-size: 13px; }
+.img-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 15px 0; }
+.img-grid img { width: calc(33% - 8px); height: 170px; object-fit: cover; border: 1px solid #00ff41; filter: grayscale(30%) brightness(0.8); }
+.img-grid img:hover { filter: none; box-shadow: 0 0 12px #00ff41; }
+.timeline { list-style: none; padding: 0; }
+.timeline li { padding: 12px 0 12px 22px; border-left: 2px solid #00ff41; margin-bottom: 8px; position: relative; color: #b0b0b0; font-size: 14px; }
+.timeline li::before { content: ">"; color: #00ff41; position: absolute; left: -12px; background: #0a0a0a; font-weight: bold; }
+.timeline li strong { color: #00ff41; display: block; margin-bottom: 4px; }
+.links-list { list-style: none; padding: 0; }
+.links-list li { padding: 9px 0; border-bottom: 1px solid #1a4d1a; font-size: 14px; color: #b0b0b0; }
+.links-list li a { color: #00ff41; text-decoration: none; }
+.links-list li a:hover { text-shadow: 0 0 6px #00ff41; text-decoration: underline; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+table th { background-color: #003b0f; color: #00ff41; padding: 10px; text-align: left; letter-spacing: 1px; text-transform: uppercase; }
+table td { padding: 10px; border-bottom: 1px solid #1a4d1a; color: #aaa; }
+table tr:hover td { background-color: #0d1a0d; color: #00ff41; }
+.media-item { margin-bottom: 22px; }
+.media-item p { margin-bottom: 8px; color: #00ff41; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+.media-item iframe { border: 1px solid #00ff41; width: 100%; height: 300px; }
+.media-item audio { width: 100%; }
+.contact-form label { display: block; color: #00ff41; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; margin-top: 12px; }
+.contact-form input, .contact-form textarea { width: 100%; padding: 10px; background-color: #000; border: 1px solid #00ff41; color: #00ff41; font-family: 'Courier New', monospace; font-size: 13px; outline: none; }
+.contact-form textarea { height: 120px; resize: vertical; }
+.contact-form button { margin-top: 15px; background-color: #00ff41; color: #000; border: none; padding: 12px 28px; font-family: 'Courier New', monospace; font-size: 14px; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; }
+.contact-form button:hover { background-color: #007a1f; color: #00ff41; }
+footer { background-color: #000; border-top: 1px solid #003b0f; color: #007a1f; text-align: center; padding: 18px; font-size: 12px; letter-spacing: 1px; margin-top: 40px; }
+footer span { color: #00ff41; }
